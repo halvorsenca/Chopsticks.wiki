@@ -19,14 +19,18 @@ For every state there is at least one optimal action and there aren’t that man
 state,action 1 1 1 1 0,0 2 ...
 
 where
-state = player0_left player0_right player1_left player1_right action = tapper tapped
+state = player0_left player0_right player1_left player1_right current_player
+action = tapper tapped
 where the values for ‘tapper’ and ‘tapped’ are encoded:
 0 = player0_left 1 = player0_right 2 = player1_left 3 = player1_right
+
+
 This is modiﬁed to accommodate the extra hands in the game variant:
 The CSV format:
 state,action 1 1 1 1 1 1 0,0 3 ...
 where
 
-state = player0_left player0_center player0_right player1_left player1_center player1_right action = tapper tapped
+state = player0_left player0_center player0_right player1_left player1_center player1_right current_player
+action = tapper tapped
 where the values for ‘tapper’ and ‘tapped’ are encoded:
 0 = player0_left 1 = player0_center 2 = player0_right 3 = player1_left 4 = player1_center 5 = player1_right
